@@ -1,6 +1,7 @@
 Welcome to the spring-graphql wiki!
 
 ## basic POC on Spring boot + GraphQL APIs
+Sample example of GraphQL APIs implementation using Spring boot + H2 DB
 
 ## Sample images of APIs calls
 
